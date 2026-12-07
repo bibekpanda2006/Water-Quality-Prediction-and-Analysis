@@ -1,0 +1,16 @@
+{
+    "best_model": "Decision Tree",
+    "features": [
+        "ph",
+        "Hardness",
+        "Solids",
+        "Chloramines",
+        "Sulfate",
+        "Conductivity",
+        "Organic_carbon",
+        "Trihalomethanes",
+        "Turbidity"
+    ],
+    "target": "Potability",
+    "random_state": 42
+}
